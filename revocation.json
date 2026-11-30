@@ -1,5 +1,7 @@
 {
-  "revoked": [],
-  "updated": "2026-10-20T18:10:46Z",
-  "sig": "G3jdQovYLhXuNlUFhWAEpHuhfmeYfsYfeQHKuo6S+ZIpvePbeywBkoh3fQTE5n6bNx/sPoXENWrGvoqf8fJPAQ=="
+  "revoked": [
+    "175F055A159A54E6"
+  ],
+  "updated": "2026-11-30T22:07:52Z",
+  "sig": "SyAKdSZQFggfswBaIuEuPLpd+4c1MmWVF/fzecZ6J+CdHIpdXi6dq2TRs4gumD10v9Ba0XCGqH2jIx2bqFkkAw=="
 }
